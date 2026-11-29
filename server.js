@@ -11,7 +11,7 @@ dotenv.config();
 const app = express();
 
 app.use(cors({
-  origin: process.env.FRONTEND_URL || "http://localhost:5173"
+  origin: process.env.FRONTEND_URL || "https://konva-frontend-lac.vercel.app/"
 }));
 
 app.use(express.json({ limit: "1mb" }));
